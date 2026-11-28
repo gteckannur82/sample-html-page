@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample HTML Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f8;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: #2d6cdf;
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 0.5rem;
+      font-size: 2rem;
+    }
+    main {
+      max-width: 720px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+      margin-bottom: 1.5rem;
+    }
+    button {
+      background: #2d6cdf;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      padding: 0.6rem 1.2rem;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1f54b3;
+    }
+    #message {
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      color: #777;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hello, GitHub Pages!</h1>
+    <p>This is a sample HTML page hosted for free on GitHub Pages.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>About this page</h2>
+      <p>
+        This page is a single <code>index.html</code> file with inline CSS and
+        JavaScript. GitHub Pages serves it directly from the repository.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Try it</h2>
+      <button id="greetBtn">Click me</button>
+      <p id="message"></p>
+    </section>
+  </main>
+
+  <footer>
+    Sample page &middot; <span id="year"></span>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const greetings = [
+      "Nice click!",
+      "The page works.",
+      "JavaScript is running.",
+      "You found the button."
+    ];
+
+    let count = 0;
+    document.getElementById("greetBtn").addEventListener("click", function () {
+      document.getElementById("message").textContent =
+        greetings[count % greetings.length];
+      count++;
+    });
+  </script>
+</body>
+</html>
